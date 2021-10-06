@@ -1,5 +1,6 @@
-## colmap feature_extractor
 Perform feature extraction or import features for a set of images.
+
+***
 
 **image_path**\
 Root path to folder which contains the images.
